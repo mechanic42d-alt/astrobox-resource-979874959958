@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.2",
+      "versionCode" : 65538
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "一双眼睛从蓝色折线后探出，左右张望，偶尔眨眼。黑底衬托白色剪纸数字，彩色涂鸦围绕时分，星期与日期藏在黄色对话框中。\n\n上排显示小时，下排显示分钟。底部依次显示星期与当月日期。亮屏时自动播放眼睛动画，开启熄屏显示后，黑底仅保留时分。",
+    "icon" : "media/icon.png",
+    "id" : "979874959958",
+    "name" : "偷看时间",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
